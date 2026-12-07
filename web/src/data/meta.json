@@ -1,0 +1,29 @@
+{
+  "lastUpdated": "2026-12-07T15:01:17+09:00",
+  "totalProducts": 28,
+  "typeCounts": {
+    "saving": 7,
+    "deposit": 12,
+    "jeonse": 4,
+    "mortgage": 5
+  },
+  "bankCounts": {
+    "welcome": 2,
+    "shinhan": 3,
+    "hana": 3,
+    "kb": 4,
+    "kakaobank": 4,
+    "ibk": 1,
+    "tossbank": 3,
+    "ok": 1,
+    "sbi": 1,
+    "sc": 1,
+    "kbank": 2,
+    "nh": 1,
+    "woori": 2
+  },
+  "topDepositRate": 3.75,
+  "topSavingRate": 8.0,
+  "minMortgageRate": 3.72,
+  "minJeonseRate": 3.55
+}
