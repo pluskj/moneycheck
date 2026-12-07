@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Landmark } from "lucide-react";
 import { SITE_URL, PRODUCT_TYPES, CURRENT_YEAR } from "@/lib/rates";
+import { FamilyBar } from "@/components/FamilyBar";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -76,6 +77,8 @@ export default function RootLayout({
         </header>
 
         <main className="flex-1">{children}</main>
+
+        <FamilyBar current="money" />
 
         <footer className="mt-16 border-t border-slate-200 bg-white py-10 text-sm text-slate-500">
           <div className="mx-auto max-w-5xl px-4 space-y-4">
