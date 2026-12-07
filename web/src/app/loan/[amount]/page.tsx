@@ -8,6 +8,7 @@ import {
   calcEqualPaymentLoan,
   formatKRW,
   SITE_URL,
+  CURRENT_YEAR,
 } from "@/lib/rates";
 import { LoanCalculator } from "@/components/LoanCalculator";
 import { AdSlot } from "@/components/AdSlot";
@@ -25,7 +26,7 @@ export async function generateMetadata({
   const info = LOAN_AMOUNTS.find((a) => a.slug === amount);
   if (!info) return {};
   return {
-    title: `2026 ${info.label} 주택담보대출·전세대출 월 상환액 비교`,
+    title: `${CURRENT_YEAR} ${info.label} 주택담보대출·전세대출 월 상환액 비교`,
     description: `${info.label} 대출 시 30년 원리금균등 월 납입금과 전세대출 월 이자를 은행별 최저금리 기준으로 비교합니다.`,
     alternates: { canonical: `${SITE_URL}/loan/${amount}/` },
   };
@@ -52,7 +53,7 @@ export default async function LoanAmountPage({
 
       <header className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
         <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
-          2026 {info.label} 대출 월 상환액 비교 (주담대 30년 · 전세대출)
+          {CURRENT_YEAR} {info.label} 대출 월 상환액 비교 (주담대 30년 · 전세대출)
         </h1>
         <p className="mt-2 text-sm text-slate-600">
           {info.label}을 빌릴 때 은행별 최저금리 기준 매월 납부해야 하는 원리금과 이자를 비교합니다.

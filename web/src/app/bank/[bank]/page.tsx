@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
-import { getBanks, getProductsByBank, SITE_URL } from "@/lib/rates";
+import { getBanks, getProductsByBank, SITE_URL, CURRENT_YEAR } from "@/lib/rates";
 import { ProductCard } from "@/components/ProductCard";
 import { AdSlot } from "@/components/AdSlot";
 
@@ -20,7 +20,7 @@ export async function generateMetadata({
   if (!items.length) return {};
   const bankName = items[0].bankName;
   return {
-    title: `2026 ${bankName} 예금·적금·대출 금리 총정리`,
+    title: `${CURRENT_YEAR} ${bankName} 예금·적금·대출 금리 총정리`,
     description: `${bankName}의 정기예금, 적금, 주택담보대출, 전세자금대출 금리와 우대조건을 한눈에 확인하세요.`,
     alternates: { canonical: `${SITE_URL}/bank/${bank}/` },
   };
@@ -45,7 +45,7 @@ export default async function BankPage({
 
       <header className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
         <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
-          2026 {bankName} 금리 총정리 ({items.length}개 상품)
+          {CURRENT_YEAR} {bankName} 금리 총정리 ({items.length}개 상품)
         </h1>
         <p className="mt-2 text-sm text-slate-600">
           {bankName}에서 판매 중인 주요 예·적금 및 대출 상품의 기본금리·우대금리를 비교합니다.

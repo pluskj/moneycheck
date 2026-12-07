@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
-import { PRODUCT_TYPES, ProductType, getProductsByType, SITE_URL } from "@/lib/rates";
+import { PRODUCT_TYPES, ProductType, getProductsByType, SITE_URL, CURRENT_YEAR } from "@/lib/rates";
 import { ProductCard } from "@/components/ProductCard";
 import { InterestCalculator } from "@/components/InterestCalculator";
 import { LoanCalculator } from "@/components/LoanCalculator";
@@ -21,7 +21,7 @@ export async function generateMetadata({
   const info = PRODUCT_TYPES.find((t) => t.slug === type);
   if (!info) return {};
   return {
-    title: `2026 ${info.label} 금리 비교 순위 — 은행별 최고·최저 금리`,
+    title: `${CURRENT_YEAR} ${info.label} 금리 비교 순위 — 은행별 최고·최저 금리`,
     description: `${info.desc}. 시중은행·인터넷은행·저축은행 ${info.label} 금리를 한눈에 비교하고 이자 및 월 상환액을 계산하세요.`,
     alternates: { canonical: `${SITE_URL}/type/${type}/` },
   };
@@ -47,7 +47,7 @@ export default async function TypePage({
 
       <header className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
         <h1 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
-          2026 {info.label} 금리 비교 ({items.length}개 상품)
+          {CURRENT_YEAR} {info.label} 금리 비교 ({items.length}개 상품)
         </h1>
         <p className="mt-2 text-sm text-slate-600">{info.desc}</p>
       </header>

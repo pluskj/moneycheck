@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Landmark } from "lucide-react";
-import { SITE_URL, PRODUCT_TYPES } from "@/lib/rates";
+import { SITE_URL, PRODUCT_TYPES, CURRENT_YEAR } from "@/lib/rates";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "금리체크 — 2026 예금·적금·주담대·전세대출 금리 비교 & 세후 이자 계산기",
+    default: `금리체크 — ${CURRENT_YEAR} 예금·적금·주담대·전세대출 금리 비교 & 세후 이자 계산기`,
     template: "%s | 금리체크",
   },
   description:
@@ -57,7 +57,7 @@ export default function RootLayout({
               </span>
               <span className="text-lg">금리체크</span>
               <span className="hidden rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-semibold text-emerald-700 sm:inline-block">
-                2026
+                {CURRENT_YEAR}
               </span>
             </Link>
 
