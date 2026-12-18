@@ -55,22 +55,39 @@ export const PRODUCT_TYPES: {
 ];
 
 export const DEPOSIT_AMOUNTS = [
+  { slug: "500", label: "500만 원", won: 5_000_000 },
   { slug: "1000", label: "1,000만 원", won: 10_000_000 },
+  { slug: "2000", label: "2,000만 원", won: 20_000_000 },
   { slug: "3000", label: "3,000만 원", won: 30_000_000 },
+  { slug: "4000", label: "4,000만 원", won: 40_000_000 },
   { slug: "5000", label: "5,000만 원", won: 50_000_000 },
+  { slug: "6000", label: "6,000만 원", won: 60_000_000 },
+  { slug: "7000", label: "7,000만 원", won: 70_000_000 },
+  { slug: "8000", label: "8,000만 원", won: 80_000_000 },
   { slug: "10000", label: "1억 원", won: 100_000_000 },
+  { slug: "15000", label: "1억 5천만 원", won: 150_000_000 },
   { slug: "20000", label: "2억 원", won: 200_000_000 },
   { slug: "30000", label: "3억 원", won: 300_000_000 },
   { slug: "50000", label: "5억 원", won: 500_000_000 },
+  { slug: "100000", label: "10억 원", won: 1_000_000_000 },
 ] as const;
 
 export const LOAN_AMOUNTS = [
+  { slug: "3000", label: "3,000만 원", won: 30_000_000 },
+  { slug: "5000", label: "5,000만 원", won: 50_000_000 },
+  { slug: "7000", label: "7,000만 원", won: 70_000_000 },
   { slug: "10000", label: "1억 원", won: 100_000_000 },
+  { slug: "15000", label: "1억 5천만 원", won: 150_000_000 },
   { slug: "20000", label: "2억 원", won: 200_000_000 },
+  { slug: "25000", label: "2억 5천만 원", won: 250_000_000 },
   { slug: "30000", label: "3억 원", won: 300_000_000 },
+  { slug: "35000", label: "3억 5천만 원", won: 350_000_000 },
   { slug: "40000", label: "4억 원", won: 400_000_000 },
+  { slug: "45000", label: "4억 5천만 원", won: 450_000_000 },
   { slug: "50000", label: "5억 원", won: 500_000_000 },
+  { slug: "60000", label: "6억 원", won: 600_000_000 },
   { slug: "70000", label: "7억 원", won: 700_000_000 },
+  { slug: "100000", label: "10억 원", won: 1_000_000_000 },
 ] as const;
 
 const products = ratesData as RateProduct[];
